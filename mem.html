@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mouse Events</title>
+
+    <style>
+        .box {
+            width: 250px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 15px;
+            text-align: center;
+            line-height: 100px;
+            border: 2px solid black;
+        }
+    </style>
+
+    <script>
+
+        function function_over(box) {
+            box.style.backgroundColor = "orange";
+            box.innerHTML = "Mouse Over";
+        }
+
+        function function_out(box) {
+            box.style.backgroundColor = "lightblue";
+            box.innerHTML = "Mouse Out";
+        }
+
+        function function_down(box) {
+            box.style.backgroundColor = "red";
+            box.innerHTML = "Mouse Down";
+        }
+
+        function function_up(box) {
+            box.style.backgroundColor = "green";
+            box.innerHTML = "Mouse Up";
+        }
+
+        function function_move(box) {
+            box.style.backgroundColor = "pink";
+            box.innerHTML = "Mouse Moving";
+        }
+
+        function function_click(box) {
+            box.style.backgroundColor = "yellow";
+            box.innerHTML = "Single Click";
+        }
+
+        function function_doubleclick(box) {
+            box.style.backgroundColor = "purple";
+            box.innerHTML = "Double Click";
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <h2>Mouse Events</h2>
+
+    <div class="box"
+        onmouseover="function_over(this)"
+        onmouseout="function_out(this)">
+        Mouse Over / Out
+    </div>
+
+    <div class="box"
+        onmousedown="function_down(this)"
+        onmouseup="function_up(this)">
+        Mouse Down / Up
+    </div>
+
+    <div class="box"
+        onmousemove="function_move(this)">
+        Mouse Move
+    </div>
+
+    <div class="box"
+        onclick="function_click(this)">
+        Single Click
+    </div>
+
+    <div class="box"
+        ondblclick="function_doubleclick(this)">
+        Double Click
+    </div>
+
+</body>
+
+</html>
+

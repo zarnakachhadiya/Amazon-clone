@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo"></div>
+</div>
+
+<h1 class="checkout-title">Checkout</h1>
+
+<div class="checkout-container">
+
+<form class="checkout-form" onsubmit="return validateForm()">
+
+<label>Customer Name</label>
+<input type="text" id="name" placeholder="Enter Your Name">
+
+<label>Email Address</label>
+<input type="email" id="email" placeholder="Enter Your Email">
+
+<label>Shipping Address</label>
+<textarea id="address" placeholder="Enter Your Address"></textarea>
+
+<label>Mobile Number</label>
+<input type="text" id="phone" placeholder="Enter Mobile Number">
+
+<h3>Order Total : ₹79,999</h3>
+
+<button type="submit" class="place-order">
+    Confirm Order
+</button>
+
+</form>
+
+</div>
+
+<script>
+function validateForm(){
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let address = document.getElementById("address").value;
+let phone = document.getElementById("phone").value;
+
+if(name==""){
+    alert("Please Enter Customer Name");
+    return false;
+}
+
+if(email==""){
+    alert("Please Enter Email Address");
+    return false;
+}
+
+if(address==""){
+    alert("Please Enter Shipping Address");
+    return false;
+}
+
+if(phone==""){
+    alert("Please Enter Mobile Number");
+    return false;
+}
+
+if(phone.length != 10){
+    alert("Mobile Number Must Be 10 Digits");
+    return false;
+}
+
+alert("Order Placed Successfully");
+return false;
+}
+</script>
+
+</body>
+</html>
